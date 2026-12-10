@@ -1,0 +1,5 @@
+1. Block1 ∽ Block5 배치하기
+1.1. Project –Assets –Standard Assets –Prototyping –Prefabs –BlockPrototype04x04x04
+1.2. 우클릭–Duplicate 4번
+1.3. 이름변경하기Block1, Block2, Block3, Block4, Block5
+
